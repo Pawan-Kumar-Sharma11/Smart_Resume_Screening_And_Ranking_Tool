@@ -2,9 +2,8 @@ import pdfplumber
 from docx import Document
 import re
 
-# -------------------------------
+
 # Extract Text
-# -------------------------------
 
 def extract_text(file_path):
 
@@ -28,9 +27,9 @@ def extract_text(file_path):
     return ""
 
 
-# -------------------------------
+
 # Name
-# -------------------------------
+
 
 def extract_name(text):
 
@@ -45,9 +44,9 @@ def extract_name(text):
     return "Not Found"
 
 
-# -------------------------------
+
 # Email
-# -------------------------------
+
 
 def extract_email(text):
 
@@ -61,9 +60,9 @@ def extract_email(text):
     return "Not Found"
 
 
-# -------------------------------
+
 # Phone
-# -------------------------------
+
 
 SKILLS = [
 

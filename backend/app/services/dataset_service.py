@@ -4,7 +4,7 @@ from pathlib import Path
 # Project root
 PROJECT_DIR = Path(__file__).resolve().parents[3]
 
-# JSON file created in Step 8
+# JSON file 
 PARSED_FILE = PROJECT_DIR / "backend" / "data" / "parsed_resumes.json"
 
 

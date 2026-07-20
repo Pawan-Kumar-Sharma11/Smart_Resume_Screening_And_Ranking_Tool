@@ -6,9 +6,7 @@ import re
 model = SentenceTransformer("all-MiniLM-L6-v2")
 
 
-# ------------------------------------
 # Semantic Similarity Score
-# ------------------------------------
 def semantic_score(resume_text, job_description):
 
     resume_embedding = model.encode([resume_text])
@@ -25,9 +23,7 @@ def semantic_score(resume_text, job_description):
     return float(round(similarity * 100, 2))
 
 
-# ------------------------------------
 # Keyword Matching Score
-# ------------------------------------
 def keyword_score(resume_text, job_description):
 
     resume_words = set(
@@ -48,9 +44,9 @@ def keyword_score(resume_text, job_description):
     return float(round(score, 2))
 
 
-# ------------------------------------
+
 # Skill Matching Score
-# ------------------------------------
+
 def skill_score(candidate_skills, job_description):
 
     jd = job_description.lower()
@@ -69,9 +65,7 @@ def skill_score(candidate_skills, job_description):
     return float(round(score, 2))
 
 
-# ------------------------------------
 # Experience Score
-# ------------------------------------
 def experience_score(experience, job_description):
 
     jd = job_description.lower()
@@ -99,9 +93,8 @@ def experience_score(experience, job_description):
     return float(round(score, 2))
 
 
-# ------------------------------------
+
 # Final ATS Score
-# ------------------------------------
 def ats_score(candidate, job_description):
 
     semantic = semantic_score(
@@ -140,9 +133,7 @@ def ats_score(candidate, job_description):
     }
 
 
-# ------------------------------------
 # Recommendation
-# ------------------------------------
 def recommendation(score):
 
     if score >= 90:

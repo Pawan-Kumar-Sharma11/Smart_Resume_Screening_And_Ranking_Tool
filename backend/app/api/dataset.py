@@ -8,7 +8,7 @@ from app.ai.resume_parser import parse_resume
 router = APIRouter(tags=["Dataset"])
 
 
-# Change this path if your dataset is stored somewhere else
+
 
 
 PROJECT_DIR = Path(__file__).resolve().parents[3]
