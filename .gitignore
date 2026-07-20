@@ -1,0 +1,16 @@
+.venv/
+.venv-1/
+venv/
+
+dataset/
+uploads/
+
+__pycache__/
+*.pyc
+
+.env
+
+node_modules/
+
+*.db
+*.sqlite3
