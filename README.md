@@ -234,31 +234,67 @@ The final score is presented as an overall percentage along with a recommendatio
 
 ---
 
-# Screenshots
 
-### Dashboard
+### SCREEN_SHOTS
 
-_Add dashboard screenshot here._
+_ALL dashboard screenshot here._
+
+https://drive.google.com/file/d/1dcH1XdiRFC8-rSRm8kXoqNH9qm86S6Ld/view?usp=drive_link
+
+
+https://drive.google.com/file/d/18BJ3BV_UpZa0dBqYU3zRt4CMV4jtUSyD/view?usp=drive_link
+
+
+https://drive.google.com/file/d/1lWcSvH4Cx_8ZKmpc4Q2Ik5lYSppvoW5L/view?usp=drive_link
+
+
+https://drive.google.com/file/d/1stjNVnJKhAZ7hCXKfmT97JV1AsvLyUnf/view?usp=drive_link
+
+
+https://drive.google.com/file/d/1J1XwPcWms-yyjckjmIssskI00OHf1zr5/view?usp=drive_link
+
 
 ---
 
 ### Resume Upload
 
-_Add upload page screenshot here._
+_Resume upload page screenshot here._
 
+https://drive.google.com/file/d/1dcH1XdiRFC8-rSRm8kXoqNH9qm86S6Ld/view?usp=drive_link
 ---
+
 
 ### Candidate Ranking
 
-_Add candidate page screenshot here._
+_candidate page screenshot here._
+
+https://drive.google.com/file/d/1J1XwPcWms-yyjckjmIssskI00OHf1zr5/view?usp=drive_link
 
 ---
+
 
 ### Analytics Dashboard
 
-_Add analytics dashboard screenshot here._
+_analytics dashboard screenshot here._
+
+https://drive.google.com/file/d/1dMLS4PzZKZAGxdi1HFAGwk8anQizOm75/view?usp=drive_link
 
 ---
+
+### Report Dashboard
+
+_Report dashboard screenshot here._
+
+https://drive.google.com/file/d/1STdX7U3E-8ZinqYxfzIbXKbUshLOPfzR/view?usp=drive_link
+
+
+### Add and delete Job Dasboard
+
+ _Job dashboard screenshot here._
+
+https://drive.google.com/file/d/1Od69EUxWWJYxq5h_DSCshQr73w6BWlLL/view?usp=drive_link
+
+
 
 # Future Enhancements
 
